@@ -2,6 +2,8 @@
 
 A Preact and Vite app for exploring university course grades. It reads Unimetis AllGrades exports locally and saves imported records, your grade selections, manually entered grades, and ECTS credits in browser storage.
 
+[Open Unimetis Statistics on GitHub Pages](https://tasty-kiwi.github.io/unimetis-statistics/)
+
 ## Run locally
 
 ```sh
